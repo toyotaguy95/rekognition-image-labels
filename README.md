@@ -135,5 +135,5 @@ python recognize_faces.py delete
 
 - Based on the Rekognition project in Tech With Lucy's [5 Beginner AWS Cloud Projects](https://learn.zerotocloud.co/courses/5-beginner-aws-cloud-projects) course. I added command-line options, confidence filtering, grouped labels, and saving the result to a file. The course suggests the video, live camera, expression and face recognition features as next steps.
 - Photo: [St. George dog and bicycle](https://commons.wikimedia.org/wiki/File:St._George_dog_and_bicycle_(Unsplash).jpg) by Greg Rakozy, CC0, cropped.
-- Video: [Hyperlapse Frisco main St and Coleman Blvd](https://commons.wikimedia.org/wiki/File:Hyperlapse_Frisco_main_St_and_Coleman_Blvd_-_July_2026.webm), Wikimedia Commons, CC0, resized and converted.
+- Video: [Hyperlapse Frisco main St and Coleman Blvd](https://commons.wikimedia.org/wiki/File:Hyperlapse_Frisco_main_St_and_Coleman_Blvd_-_July_2026.webm) by Ranch9613, CC0, resized and converted.
 - Astronaut photos: NASA, public domain, resized and cropped. [Portrait](https://commons.wikimedia.org/wiki/File:Christina_M._Hammock_portrait.jpg) of Christina Koch, and [Anne McClain and Christina Koch](https://commons.wikimedia.org/wiki/File:ISS-59_Anne_McClain_and_Christina_Koch_pose_for_a_portrait_inside_the_Kibo_lab.jpg) on the International Space Station. NASA does not endorse this project.
