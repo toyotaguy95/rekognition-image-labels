@@ -5,3 +5,6 @@ __pycache__/
 .aws/
 *.pem
 /result.png
+/video_result.png
+/faces_result.png
+/recognize_result.png
